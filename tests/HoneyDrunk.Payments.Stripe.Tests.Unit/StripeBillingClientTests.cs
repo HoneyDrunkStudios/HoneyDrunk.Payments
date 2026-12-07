@@ -907,7 +907,7 @@ public sealed class StripeBillingClientTests
         Assert.Equal("sk_test", options.ApiKey);
         Assert.Equal("idem-1", options.IdempotencyKey);
         Assert.Equal(StripeBillingSdk.StripeApiVersion, StripeConfiguration.ApiVersion);
-        Assert.Equal("2026-10-28.endive", StripeBillingSdk.StripeApiVersion);
+        Assert.Equal("2026-11-18.endive", StripeBillingSdk.StripeApiVersion);
     }
 
     [Theory]
@@ -1381,6 +1381,7 @@ public sealed class StripeBillingClientTests
     [Theory]
     [InlineData("2026-08-26.dahlia")]
     [InlineData("2026-10-28.endive")]
+    [InlineData("2026-11-18.endive")]
     public async Task StripeWebhookEventValidatorAcceptsRealStripeSignedWebhookPayload(string apiVersion)
     {
         const string WebhookSecret = "whsec_test_secret";
