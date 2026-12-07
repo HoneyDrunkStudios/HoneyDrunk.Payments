@@ -9,7 +9,7 @@ namespace HoneyDrunk.Payments.Stripe;
 /// </summary>
 internal sealed class StripeBillingSdk : IStripeBillingSdk
 {
-    internal const string StripeApiVersion = "2026-10-28.endive";
+    internal const string StripeApiVersion = "2026-11-18.endive";
 
     private readonly IStripeApiKeyProvider apiKeyProvider;
     private readonly MeterEventService meterEvents = new();

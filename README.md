@@ -33,7 +33,7 @@ For payment tests in a sandbox with no tax origin, compose
 `StripeBillingClient(apiKeyProvider, disableAutomaticTaxInSandbox: true)`.
 The adapter rejects that option before making any Checkout request with a
 live or unrecognized key. Stripe requests are pinned to API version
-`2026-10-28.endive`.
+`2026-11-18.endive`.
 
 Reusable provider contract assertions live in the approved test helper project
 `HoneyDrunk.Payments.Tests.Unit`.
