@@ -20,7 +20,7 @@ jobs:
       - name: Setup .NET
         uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: '11.0.100'
+          dotnet-version: '11.0.101'
 
       - name: Test Abstractions contract shape
         run: dotnet test ./tests/HoneyDrunk.Payments.Abstractions.Tests.Unit/HoneyDrunk.Payments.Abstractions.Tests.Unit.csproj -c Release
@@ -37,7 +37,7 @@ jobs:
       security-events: write
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/pr-core.yml@main
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       configuration: 'Release'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
@@ -75,7 +75,7 @@ jobs:
       pull-requests: write
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/job-sonarcloud.yml@20166f0d62b7027ad46130ec2c8f4eb652e0ffa5
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
       project-path: './HoneyDrunk.Payments.slnx'
@@ -146,7 +146,7 @@ jobs:
       checks: write
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/coverage-baseline-ratchet.yml@main
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       configuration: 'Release'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
